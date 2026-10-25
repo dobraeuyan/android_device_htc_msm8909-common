@@ -1,0 +1,2 @@
+qmux_socket(hal_gnss_default)
+qmux_socket(location)

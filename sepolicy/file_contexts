@@ -1,0 +1,58 @@
+/dev/htcdiag                u:object_r:diag_device:s0
+/dev/htc-acoustic           u:object_r:audio_device:s0
+/dev/htc-portlist           u:object_r:htc_device:s0
+/dev/htc_batt               u:object_r:htc_batt_device:s0
+/dev/htc_sdservice          u:object_r:vold_device:s0
+
+/dev/lightsensor            u:object_r:sensors_device:s0
+/dev/akm8975_aot            u:object_r:sensors_device:s0
+/dev/bma150                 u:object_r:sensors_device:s0
+/dev/cm3602                 u:object_r:sensors_device:s0
+
+/dev/pn547                  u:object_r:nfc_device:s0
+/dev/nfc-nci                u:object_r:nfc_device:s0
+
+/carrier(/.*)?              u:object_r:radio_data_file:s0
+/devlog(/.*)?               u:object_r:htc_log_file:s0
+/fataldevlog(/.*)?          u:object_r:htc_fatallog_file:s0
+/persist/misc(/.*)?         u:object_r:persist_misc_file:s0
+
+/dev/block/by-name/frp                      u:object_r:frp_block_device:s0
+/dev/block/mmcblk0p49                       u:object_r:frp_block_device:s0
+
+/dev/block/by-name/misc                     u:object_r:misc_block_device:s0
+/dev/block/mmcblk0p26                       u:object_r:misc_block_device:s0
+
+/dev/block/mmcblk0p35                       u:object_r:ssd_device:s0
+
+/dev/block/by-name/cdma_record              u:object_r:modem_efs_partition_device:s0
+/dev/block/by-name/fsc                      u:object_r:modem_efs_partition_device:s0
+/dev/block/by-name/fsg                      u:object_r:modem_efs_partition_device:s0
+/dev/block/by-name/modem_st1                u:object_r:modem_efs_partition_device:s0
+/dev/block/by-name/modem_st2                u:object_r:modem_efs_partition_device:s0
+/dev/block/by-name/rfg_[0-9]+               u:object_r:modem_efs_partition_device:s0
+/dev/block/mmcblk0p12                       u:object_r:modem_efs_partition_device:s0
+/dev/block/mmcblk0p13                       u:object_r:modem_efs_partition_device:s0
+/dev/block/mmcblk0p14                       u:object_r:modem_efs_partition_device:s0
+/dev/block/mmcblk0p15                       u:object_r:modem_efs_partition_device:s0
+/dev/block/mmcblk0p16                       u:object_r:modem_efs_partition_device:s0
+/dev/block/mmcblk0p17                       u:object_r:modem_efs_partition_device:s0
+/dev/block/mmcblk0p18                       u:object_r:modem_efs_partition_device:s0
+/dev/block/mmcblk0p19                       u:object_r:modem_efs_partition_device:s0
+/dev/block/mmcblk0p20                       u:object_r:modem_efs_partition_device:s0
+/dev/block/mmcblk0p28                       u:object_r:modem_efs_partition_device:s0
+/dev/block/mmcblk0p29                       u:object_r:modem_efs_partition_device:s0
+/dev/block/mmcblk0p34                       u:object_r:modem_efs_partition_device:s0
+/dev/block/mmcblk0p36                       u:object_r:modem_efs_partition_device:s0
+/dev/block/mmcblk0p37                       u:object_r:modem_efs_partition_device:s0
+/dev/block/mmcblk0p38                       u:object_r:modem_efs_partition_device:s0
+/dev/block/mmcblk0p39                       u:object_r:modem_efs_partition_device:s0
+/dev/block/mmcblk0p40                       u:object_r:modem_efs_partition_device:s0
+/dev/block/mmcblk0p41                       u:object_r:modem_efs_partition_device:s0
+/dev/block/mmcblk0p42                       u:object_r:modem_efs_partition_device:s0
+/dev/block/mmcblk0p43                       u:object_r:modem_efs_partition_device:s0
+
+/vendor/bin/rmt_storage_htc                 u:object_r:rmt_storage_exec:s0
+/vendor/bin/htc-fw-link\.sh                 u:object_r:qti_init_shell_exec:s0
+
+/mnt/vendor/fwlink(/.*)?                    u:object_r:vendor_fwlink_file:s0

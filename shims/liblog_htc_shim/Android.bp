@@ -1,0 +1,9 @@
+cc_library_shared {
+    name: "liblog_htc_shim",
+    srcs: ["liblog_htc_shim.c"],
+    vendor: true,
+    cflags: [
+        "-Wall",
+        "-Werror",
+    ],
+}

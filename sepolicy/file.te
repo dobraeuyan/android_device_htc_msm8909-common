@@ -1,0 +1,13 @@
+type htc_device, dev_type;
+type htc_batt_device, dev_type;
+
+type bt_mac_sysfs, sysfs_type, fs_type;
+type proc_calibration, fs_type, proc_type;
+
+type persist_misc_file, file_type, data_file_type;
+type htc_log_file, file_type, data_file_type;
+type htc_fatallog_file, file_type, data_file_type;
+
+type sysfs_firmware_class, sysfs_type, fs_type;
+
+type vendor_fwlink_file, file_type;

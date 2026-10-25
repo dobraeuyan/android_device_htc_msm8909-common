@@ -1,0 +1,21 @@
+genfscon proc  /calibration            u:object_r:proc_calibration:s0
+
+genfscon sysfs /module/htc_bdaddress/parameters/bdaddress u:object_r:bt_mac_sysfs:s0
+
+genfscon sysfs /devices/platform/soc/78b8000.i2c/i2c-4/4-0057/power_supply u:object_r:sysfs_battery_supply:s0
+
+genfscon sysfs /devices/platform/soc/200f000.qcom,spmi/spmi-0/spmi0-00/200f000.qcom,spmi:qcom,pm8909@0:qcom,vmbms/power_supply u:object_r:sysfs_battery_supply:s0
+
+genfscon sysfs /devices/platform/soc/200f000.qcom,spmi/spmi-0/spmi0-01/200f000.qcom,spmi:qcom,pm8909@1:qcom,vibrator@c000/leds u:object_r:sysfs_leds:s0
+
+genfscon sysfs /devices/platform/soc/200f000.qcom,spmi/spmi-0/spmi0-00/200f000.qcom,spmi:qcom,pm8909@0:qcom,leds@a300/leds u:object_r:sysfs_leds:s0
+
+genfscon sysfs /devices/platform/soc/78b8000.i2c/i2c-4/4-0036/leds u:object_r:sysfs_leds:s0
+
+genfscon sysfs /devices/platform/soc/78b8000.i2c/i2c-4/4-0033/leds u:object_r:sysfs_leds:s0
+
+genfscon sysfs /devices/platform/soc/200f000.qcom,spmi/spmi-0/spmi0-00/200f000.qcom,spmi:qcom,pm8909@0:qcom,pm8909_rtc/rtc u:object_r:sysfs_rtc:s0
+
+genfscon sysfs /devices/platform/soc/78b5000.i2c/i2c-1/1-0018 u:object_r:sysfs_sensors:s0
+
+genfscon sysfs /module/firmware_class/parameters u:object_r:sysfs_firmware_class:s0

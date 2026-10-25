@@ -1,0 +1,11 @@
+r_dir_file(qti_init_shell, firmware_file)
+r_dir_file(qti_init_shell, vendor_fwlink_file)
+allow qti_init_shell vendor_fwlink_file:dir create_dir_perms;
+allow qti_init_shell vendor_fwlink_file:file create_file_perms;
+
+r_dir_file(qti_init_shell, sysfs_ssr)
+allow qti_init_shell sysfs_ssr:file w_file_perms;
+allow qti_init_shell sysfs_firmware_class:dir search;
+allow qti_init_shell sysfs_firmware_class:file rw_file_perms;
+
+set_prop(qti_init_shell, vendor_usb_rndis_prop)

@@ -1,0 +1,5 @@
+allow wcnss_service proc_calibration:file r_file_perms;
+
+set_prop(wcnss_service, wifi_prop)
+
+r_dir_file(wcnss_service, vendor_fwlink_file)

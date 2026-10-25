@@ -1,0 +1,2 @@
+sys.mobicore.enable          u:object_r:vendor_htc_tee_prop:s0
+sys.usb.rndis.func.name      u:object_r:vendor_usb_rndis_prop:s0

@@ -1,0 +1,1 @@
+allow bluetooth bt_mac_sysfs:file { read open getattr };
