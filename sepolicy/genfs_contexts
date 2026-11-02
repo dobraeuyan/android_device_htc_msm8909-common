@@ -18,4 +18,7 @@ genfscon sysfs /devices/platform/soc/200f000.qcom,spmi/spmi-0/spmi0-00/200f000.q
 
 genfscon sysfs /devices/platform/soc/78b5000.i2c/i2c-1/1-0018 u:object_r:sysfs_sensors:s0
 
+genfscon sysfs /devices/virtual/input/input3/lightsensor-level u:object_r:sysfs_sensors:s0
+genfscon sysfs /devices/virtual/input/input4/proximity u:object_r:sysfs_sensors:s0
+
 genfscon sysfs /module/firmware_class/parameters u:object_r:sysfs_firmware_class:s0
