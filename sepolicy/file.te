@@ -11,3 +11,4 @@ type htc_fatallog_file, file_type, data_file_type;
 type sysfs_firmware_class, sysfs_type, fs_type;
 
 type vendor_fwlink_file, file_type;
+type sysfs_camera_awb_cal, sysfs_type, fs_type;

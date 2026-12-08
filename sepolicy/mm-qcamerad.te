@@ -1,0 +1,2 @@
+allow mm-qcamerad sysfs_camera_awb_cal:dir r_dir_perms;
+allow mm-qcamerad sysfs_camera_awb_cal:file r_file_perms;

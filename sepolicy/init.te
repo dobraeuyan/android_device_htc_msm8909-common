@@ -1,0 +1,2 @@
+allow init sysfs_touch:dir search;
+allow init sysfs_tap_to_wake:file setattr;

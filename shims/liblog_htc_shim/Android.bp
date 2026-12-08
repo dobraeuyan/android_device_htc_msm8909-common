@@ -1,6 +1,19 @@
 cc_library_shared {
+    name: "libhlg",
+    srcs: ["liblog_htc_shim.c"],
+    shared_libs: ["liblog"],
+    vendor: true,
+    ldflags: ["-Wl,-z,global"],
+    cflags: [
+        "-Wall",
+        "-Werror",
+    ],
+}
+
+cc_library_shared {
     name: "liblog_htc_shim",
     srcs: ["liblog_htc_shim.c"],
+    shared_libs: ["liblog"],
     vendor: true,
     cflags: [
         "-Wall",
